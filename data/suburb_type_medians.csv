@@ -1,0 +1,821 @@
+Level,Suburb,Type,Bathroom,Car,Landsize,BuildingArea,YearBuilt
+suburb_type,Abbotsford,h,1.0,,162.0,107.0,1900.0
+suburb_type,Abbotsford,t,2.0,,51.0,,2010.0
+suburb_type,Abbotsford,u,1.0,,0.0,55.0,2011.0
+suburb_type,Aberfeldie,h,2.0,,578.0,170.5,1962.5
+suburb_type,Aberfeldie,t,2.0,,224.0,193.0,2013.0
+suburb_type,Aberfeldie,u,1.0,,114.5,75.5,1970.0
+suburb_type,Airport West,h,1.0,,595.0,131.5,1970.0
+suburb_type,Airport West,t,2.0,,248.5,133.5,2010.0
+suburb_type,Airport West,u,1.0,,168.5,89.0,2006.0
+suburb_type,Albanvale,h,1.0,,545.0,126.0,1980.0
+suburb_type,Albanvale,u,1.0,,218.0,,
+suburb_type,Albert Park,h,1.0,,162.5,132.0,1900.0
+suburb_type,Albert Park,t,1.5,,718.0,,1980.0
+suburb_type,Albert Park,u,1.0,,0.0,58.0,1930.0
+suburb_type,Albion,h,1.0,,689.0,121.0,1950.0
+suburb_type,Albion,t,1.0,,100.0,110.0,1990.0
+suburb_type,Albion,u,1.0,,247.0,127.0,1975.0
+suburb_type,Alphington,h,2.0,,593.5,165.0,1940.0
+suburb_type,Alphington,t,2.0,,155.0,140.0,1985.5
+suburb_type,Alphington,u,1.0,,0.0,60.0,1960.0
+suburb_type,Altona,h,1.0,,604.0,130.0,1965.0
+suburb_type,Altona,t,2.0,,205.5,139.0,2008.0
+suburb_type,Altona,u,1.0,,168.0,82.5,1989.0
+suburb_type,Altona Meadows,h,2.0,,530.0,154.0,1989.0
+suburb_type,Altona Meadows,t,2.0,,194.0,128.0,2002.0
+suburb_type,Altona Meadows,u,1.0,,205.0,,1990.0
+suburb_type,Altona North,h,1.0,,557.0,131.0,1970.0
+suburb_type,Altona North,t,2.0,,252.0,127.0,2010.5
+suburb_type,Altona North,u,1.0,,166.5,79.0,1967.5
+suburb_type,Ardeer,h,1.0,,604.0,112.0,1970.0
+suburb_type,Ardeer,t,,,,,
+suburb_type,Armadale,h,2.0,,322.0,128.0,1910.0
+suburb_type,Armadale,t,2.0,,103.0,141.0,1997.5
+suburb_type,Armadale,u,1.0,,0.0,74.0,1970.0
+suburb_type,Ascot Vale,h,1.0,,346.0,147.5,1920.0
+suburb_type,Ascot Vale,t,2.0,,171.5,132.0,2011.0
+suburb_type,Ascot Vale,u,1.0,,0.0,70.0,1975.0
+suburb_type,Ashburton,h,2.0,,681.0,180.0,1950.0
+suburb_type,Ashburton,t,2.0,,295.0,199.0,2007.0
+suburb_type,Ashburton,u,1.0,,483.5,,2010.0
+suburb_type,Ashwood,h,2.0,,725.0,154.0,1958.0
+suburb_type,Ashwood,t,1.5,,256.0,132.0,2005.0
+suburb_type,Ashwood,u,1.0,,216.0,88.0,2003.0
+suburb_type,Aspendale,h,2.0,,552.5,142.0,1965.0
+suburb_type,Aspendale,t,2.0,,142.0,143.0,2006.0
+suburb_type,Aspendale,u,,,,,
+suburb_type,Aspendale Gardens,h,2.0,,573.5,137.0,1980.0
+suburb_type,Attwood,h,2.0,,643.0,231.5,2000.0
+suburb_type,Avondale Heights,h,1.0,,585.0,132.5,1970.0
+suburb_type,Avondale Heights,t,2.0,,339.0,181.0,2002.5
+suburb_type,Avondale Heights,u,1.0,,263.0,117.5,1995.0
+suburb_type,Bacchus Marsh,h,1.5,,818.0,129.0,1973.0
+suburb_type,Balaclava,h,1.0,,178.0,100.0,1910.0
+suburb_type,Balaclava,t,2.0,,114.0,137.5,2004.5
+suburb_type,Balaclava,u,1.0,,0.0,59.0,1965.0
+suburb_type,Balwyn,h,2.0,,678.0,245.0,1955.0
+suburb_type,Balwyn,t,2.0,,232.0,167.0,1998.5
+suburb_type,Balwyn,u,1.0,,118.5,88.0,1977.0
+suburb_type,Balwyn North,h,2.0,,710.0,198.0,1960.0
+suburb_type,Balwyn North,t,2.0,,265.0,181.0,2008.0
+suburb_type,Balwyn North,u,1.0,,196.0,112.0,1970.0
+suburb_type,Bayswater,h,2.0,,725.0,144.5,1970.0
+suburb_type,Bayswater,t,2.5,,245.5,140.0,1990.0
+suburb_type,Bayswater,u,1.0,,410.0,72.5,1972.5
+suburb_type,Bayswater North,h,2.0,,787.0,147.5,1990.0
+suburb_type,Bayswater North,u,1.5,,399.0,,1970.0
+suburb_type,Beaconsfield,h,2.0,,900.0,244.0,2005.0
+suburb_type,Beaconsfield,u,1.0,,460.0,,
+suburb_type,Beaconsfield Upper,h,2.0,,1031.0,161.0,1960.0
+suburb_type,Beaumaris,h,2.0,,692.0,223.0,1980.0
+suburb_type,Beaumaris,t,2.0,,302.5,227.5,2008.5
+suburb_type,Beaumaris,u,1.0,,,,
+suburb_type,Bellfield,h,1.0,,631.0,98.755,1955.0
+suburb_type,Bellfield,u,1.0,,623.0,,
+suburb_type,Bentleigh,h,2.0,,613.0,178.0,1950.0
+suburb_type,Bentleigh,t,2.0,,309.0,205.0,2010.0
+suburb_type,Bentleigh,u,1.0,,225.0,92.0,1969.0
+suburb_type,Bentleigh East,h,1.0,,609.5,146.0,1960.0
+suburb_type,Bentleigh East,t,2.0,,296.0,184.0,2010.0
+suburb_type,Bentleigh East,u,1.0,,255.0,100.0,1996.0
+suburb_type,Berwick,h,2.0,,687.0,191.5,2004.0
+suburb_type,Berwick,u,,,,,
+suburb_type,Black Rock,h,2.0,,662.0,274.0,1950.0
+suburb_type,Black Rock,t,2.0,,314.0,,
+suburb_type,Black Rock,u,1.0,,182.5,88.0,1970.0
+suburb_type,Blackburn,h,2.0,,696.5,194.0,1957.0
+suburb_type,Blackburn,t,1.0,,300.0,,
+suburb_type,Blackburn,u,1.0,,0.0,63.5,1962.5
+suburb_type,Blackburn North,h,2.0,,653.0,164.0,1966.5
+suburb_type,Blackburn North,t,2.0,,278.0,200.0,1970.0
+suburb_type,Blackburn North,u,1.0,,305.0,305.0,1970.0
+suburb_type,Blackburn South,h,2.0,,601.0,139.0,1974.0
+suburb_type,Blackburn South,t,2.5,,192.0,16.0,1998.0
+suburb_type,Blackburn South,u,1.0,,334.0,85.0,1970.0
+suburb_type,Bonbeach,h,2.0,,600.5,150.0,1965.0
+suburb_type,Bonbeach,t,3.0,,353.0,222.0,2004.0
+suburb_type,Bonbeach,u,,,,,
+suburb_type,Boronia,h,2.0,,739.0,140.5,1970.0
+suburb_type,Boronia,t,2.0,,261.0,,
+suburb_type,Boronia,u,,,,,
+suburb_type,Botanic Ridge,h,2.0,,629.0,223.0,2010.0
+suburb_type,Box Hill,h,2.0,,669.0,158.5,1930.0
+suburb_type,Box Hill,t,2.0,,238.0,144.0,2004.0
+suburb_type,Box Hill,u,1.0,,152.0,80.5,1970.0
+suburb_type,Braybrook,h,1.0,,587.0,109.0,1960.0
+suburb_type,Braybrook,t,2.0,,178.0,107.0,2003.0
+suburb_type,Braybrook,u,2.0,,327.0,124.0,2006.0
+suburb_type,Briar Hill,h,1.0,,715.0,145.0,1976.0
+suburb_type,Briar Hill,t,2.0,,189.0,,
+suburb_type,Briar Hill,u,1.0,,249.0,104.0,1980.0
+suburb_type,Brighton,h,2.0,,545.0,211.0,1947.5
+suburb_type,Brighton,t,2.0,,323.0,192.5,1995.0
+suburb_type,Brighton,u,1.0,,100.0,75.0,1970.0
+suburb_type,Brighton East,h,2.0,,623.0,224.5,1950.0
+suburb_type,Brighton East,t,2.0,,300.5,199.5,2000.0
+suburb_type,Brighton East,u,1.0,,180.0,90.0,1970.0
+suburb_type,Broadmeadows,h,1.0,,647.0,106.0,1960.0
+suburb_type,Broadmeadows,t,2.0,,238.5,123.21,2010.0
+suburb_type,Broadmeadows,u,1.0,,171.0,94.0,2008.5
+suburb_type,Brookfield,h,2.0,,673.0,189.0,2000.0
+suburb_type,Brooklyn,h,1.0,,697.0,121.5,1982.0
+suburb_type,Brooklyn,t,2.0,,213.0,129.0,2010.0
+suburb_type,Brooklyn,u,1.0,,179.0,103.0,2006.0
+suburb_type,Brunswick,h,1.0,,280.0,119.5,1910.0
+suburb_type,Brunswick,t,2.0,,95.0,111.0,2007.0
+suburb_type,Brunswick,u,1.0,,0.0,61.0,1970.0
+suburb_type,Brunswick East,h,1.0,,216.0,118.0,1920.0
+suburb_type,Brunswick East,t,2.0,,76.0,121.8,2000.0
+suburb_type,Brunswick East,u,1.0,,0.0,61.0,2006.5
+suburb_type,Brunswick West,h,1.0,,434.0,134.5,1930.0
+suburb_type,Brunswick West,t,1.0,,120.0,104.0,2009.0
+suburb_type,Brunswick West,u,1.0,,0.0,62.0,1970.0
+suburb_type,Bulla,h,1.0,,,,
+suburb_type,Bulleen,h,2.0,,650.0,185.0,1970.0
+suburb_type,Bulleen,t,2.0,,299.0,133.0,2000.0
+suburb_type,Bulleen,u,1.0,,345.5,116.0,1999.5
+suburb_type,Bullengarook,h,2.0,,23400.0,283.0,1991.5
+suburb_type,Bundoora,h,2.0,,557.0,160.0,1978.0
+suburb_type,Bundoora,t,2.0,,201.0,95.0,2010.0
+suburb_type,Bundoora,u,2.0,,,92.0,
+suburb_type,Burnley,h,1.0,,160.5,110.5,1910.0
+suburb_type,Burnley,u,1.0,,,44.0,1970.0
+suburb_type,Burnside,h,2.0,,564.0,177.5,2000.0
+suburb_type,Burnside Heights,h,2.0,,445.5,180.0,2007.0
+suburb_type,Burwood,h,1.0,,695.0,155.5,1957.5
+suburb_type,Burwood,t,2.0,,217.0,147.0,2008.5
+suburb_type,Burwood,u,1.0,,217.0,120.0,1977.5
+suburb_type,Burwood East,h,1.0,,590.0,144.87405,1964.0
+suburb_type,Burwood East,t,2.0,,306.0,138.0,1999.0
+suburb_type,Burwood East,u,1.5,,293.0,143.0,2000.0
+suburb_type,Cairnlea,h,2.0,,481.0,174.0,2006.0
+suburb_type,Camberwell,h,2.0,,661.0,197.0,1938.0
+suburb_type,Camberwell,t,2.0,,232.0,191.5,2006.0
+suburb_type,Camberwell,u,1.0,,137.0,77.0,1967.0
+suburb_type,Campbellfield,h,1.0,,597.5,168.5,1975.0
+suburb_type,Campbellfield,t,,,,,
+suburb_type,Canterbury,h,2.0,,685.0,232.0,1935.0
+suburb_type,Canterbury,t,2.0,,318.0,232.0,
+suburb_type,Canterbury,u,1.0,,117.0,85.75,1965.0
+suburb_type,Carlton,h,1.0,,118.0,99.0,1890.0
+suburb_type,Carlton,t,2.0,,1199.5,114.0,1929.0
+suburb_type,Carlton,u,1.0,,0.0,68.5,2003.0
+suburb_type,Carlton North,h,1.0,,174.5,132.5,1900.0
+suburb_type,Carlton North,t,1.0,,1031.0,,1970.0
+suburb_type,Carlton North,u,1.0,,0.0,70.0,1970.0
+suburb_type,Carnegie,h,2.0,,561.0,169.0,1930.0
+suburb_type,Carnegie,t,2.0,,219.5,114.5,2000.0
+suburb_type,Carnegie,u,1.0,,0.0,71.0,1970.0
+suburb_type,Caroline Springs,h,2.0,,406.0,191.0,2005.0
+suburb_type,Caroline Springs,t,1.5,,97.0,136.49,2009.5
+suburb_type,Carrum,h,1.0,,538.0,134.0,1955.0
+suburb_type,Carrum,t,1.0,,198.0,94.0,1980.0
+suburb_type,Carrum,u,1.0,,199.0,84.0,1984.5
+suburb_type,Carrum Downs,h,2.0,,587.0,132.0,1995.0
+suburb_type,Carrum Downs,u,2.0,,,,2008.0
+suburb_type,Caulfield,h,1.0,,387.0,155.0,1920.0
+suburb_type,Caulfield,t,3.0,,812.0,,
+suburb_type,Caulfield,u,1.0,,0.0,78.0,1960.0
+suburb_type,Caulfield East,h,1.5,,581.5,181.5,1915.0
+suburb_type,Caulfield East,t,2.0,,,169.0,2000.0
+suburb_type,Caulfield East,u,1.0,,980.5,,1960.0
+suburb_type,Caulfield North,h,2.0,,443.0,166.0,1915.0
+suburb_type,Caulfield North,t,,,,,
+suburb_type,Caulfield North,u,1.0,,0.0,67.0,1989.5
+suburb_type,Caulfield South,h,2.0,,419.0,132.0,1940.0
+suburb_type,Caulfield South,t,2.0,,265.0,165.0,2000.0
+suburb_type,Caulfield South,u,1.0,,90.0,75.5,1970.0
+suburb_type,Chadstone,h,1.0,,600.5,99.0,1965.0
+suburb_type,Chadstone,t,2.0,,209.0,134.5,2011.5
+suburb_type,Chadstone,u,2.0,,260.5,112.0,2000.0
+suburb_type,Chelsea,h,2.0,,534.0,127.0,1965.0
+suburb_type,Chelsea,t,2.0,,,,
+suburb_type,Chelsea,u,1.0,,392.0,94.5,1995.5
+suburb_type,Chelsea Heights,h,2.0,,554.0,173.0,1975.0
+suburb_type,Chelsea Heights,t,,,,,
+suburb_type,Chelsea Heights,u,1.0,,241.0,95.0,1998.0
+suburb_type,Cheltenham,h,2.0,,590.0,157.0,1960.0
+suburb_type,Cheltenham,t,2.0,,259.0,133.5,2013.0
+suburb_type,Cheltenham,u,1.0,,198.5,94.0,1972.0
+suburb_type,Chirnside Park,h,2.0,,797.0,183.0,1988.0
+suburb_type,Clarinda,h,2.0,,626.5,149.0,1975.0
+suburb_type,Clarinda,t,2.0,,,171.0,2010.0
+suburb_type,Clarinda,u,,,,,
+suburb_type,Clayton,h,1.0,,725.0,130.0,1967.5
+suburb_type,Clayton,t,,,,,
+suburb_type,Clayton,u,1.0,,318.0,101.5,1977.5
+suburb_type,Clayton South,h,1.0,,601.0,123.0,1960.0
+suburb_type,Clayton South,t,2.5,,304.0,147.0,2007.0
+suburb_type,Clayton South,u,1.0,,638.5,96.0,1970.0
+suburb_type,Clifton Hill,h,1.0,,185.0,116.5,1900.0
+suburb_type,Clifton Hill,t,2.0,,67.0,117.5,2005.0
+suburb_type,Clifton Hill,u,1.0,,0.0,77.0,1970.0
+suburb_type,Clyde North,h,2.0,,,117.0,2012.0
+suburb_type,Coburg,h,1.0,,404.5,128.5,1930.0
+suburb_type,Coburg,t,2.0,,119.5,112.0,2007.0
+suburb_type,Coburg,u,1.0,,0.0,73.0,1972.5
+suburb_type,Coburg North,h,1.0,,506.0,120.0,1955.0
+suburb_type,Coburg North,t,2.0,,178.0,105.0,2010.5
+suburb_type,Coburg North,u,1.0,,84.0,,1970.0
+suburb_type,Coldstream,h,2.0,,859.0,,1980.0
+suburb_type,Collingwood,h,1.0,,150.5,104.0,1900.0
+suburb_type,Collingwood,t,1.0,,112.0,90.0,1997.5
+suburb_type,Collingwood,u,1.0,,0.0,75.0,1970.0
+suburb_type,Coolaroo,h,1.0,,596.0,113.0,1970.0
+suburb_type,Craigieburn,h,2.0,,495.0,161.5,2009.0
+suburb_type,Craigieburn,t,1.0,,164.5,122.0,2012.5
+suburb_type,Craigieburn,u,,,,,
+suburb_type,Cranbourne,h,2.0,,581.5,200.0,1984.0
+suburb_type,Cranbourne East,h,,,,,
+suburb_type,Cranbourne North,h,2.0,,579.0,149.0,1990.0
+suburb_type,Cranbourne West,h,2.0,,564.0,123.0,2003.0
+suburb_type,Cremorne,h,1.0,,146.0,113.0,1900.0
+suburb_type,Cremorne,t,1.0,,151.0,151.0,1998.0
+suburb_type,Cremorne,u,1.0,,0.0,75.0,2007.0
+suburb_type,Croydon,h,2.0,,864.0,180.5,1970.0
+suburb_type,Croydon,t,1.0,,2040.0,,
+suburb_type,Croydon,u,1.0,,397.0,157.0,1950.0
+suburb_type,Croydon Hills,h,2.0,,731.0,218.0,1985.0
+suburb_type,Croydon North,h,2.0,,864.0,156.5,1982.5
+suburb_type,Croydon North,u,1.0,,297.0,,
+suburb_type,Croydon South,h,1.0,,745.5,164.5,1970.5
+suburb_type,Croydon South,t,2.0,,299.0,,
+suburb_type,Dallas,h,1.0,,585.0,106.0,1965.0
+suburb_type,Dallas,t,,,,,
+suburb_type,Dandenong,h,1.0,,610.5,141.0,1960.0
+suburb_type,Dandenong,u,1.0,,145.5,,1985.5
+suburb_type,Dandenong North,h,2.0,,610.0,136.0,1975.0
+suburb_type,Dandenong North,u,1.0,,210.0,73.0,1977.5
+suburb_type,Darley,h,,,,,
+suburb_type,Deepdene,h,2.0,,958.0,370.0,1940.0
+suburb_type,Deepdene,t,2.0,,254.0,172.0,1995.0
+suburb_type,Deepdene,u,,,,,
+suburb_type,Deer Park,h,1.0,,586.0,130.5,1990.0
+suburb_type,Deer Park,t,2.0,,279.0,,
+suburb_type,Deer Park,u,,,,,
+suburb_type,Delahey,h,2.0,,528.0,140.0,1995.0
+suburb_type,Derrimut,h,2.0,,540.0,221.5,2010.0
+suburb_type,Diamond Creek,h,2.0,,767.0,139.5,1985.5
+suburb_type,Diamond Creek,t,,,,,
+suburb_type,Diamond Creek,u,,,,,
+suburb_type,Diggers Rest,h,2.0,,608.0,170.0,1980.0
+suburb_type,Diggers Rest,u,2.0,,,115.0,2013.0
+suburb_type,Dingley Village,h,2.0,,560.5,168.0,1978.0
+suburb_type,Dingley Village,t,2.0,,251.0,185.0,1998.0
+suburb_type,Dingley Village,u,1.0,,1226.5,,1977.5
+suburb_type,Docklands,t,2.0,,0.0,,
+suburb_type,Docklands,u,1.5,,0.0,128.0,
+suburb_type,Doncaster,h,2.0,,680.0,171.5,1970.0
+suburb_type,Doncaster,t,2.0,,212.5,149.5,2009.5
+suburb_type,Doncaster,u,1.0,,203.0,114.0,1986.0
+suburb_type,Doncaster East,h,2.0,,664.0,175.0,1976.5
+suburb_type,Doncaster East,t,2.0,,324.0,203.0,2009.5
+suburb_type,Doncaster East,u,2.0,,215.5,143.5,1980.0
+suburb_type,Donvale,h,2.0,,723.0,208.0,1980.0
+suburb_type,Donvale,t,2.0,,243.0,173.0,2007.0
+suburb_type,Donvale,u,1.5,,274.5,107.0,1970.0
+suburb_type,Doreen,h,2.0,,387.0,149.0,2011.0
+suburb_type,Doreen,u,2.0,,315.0,120.0,2013.0
+suburb_type,Doveton,h,1.0,,587.0,97.0,1960.0
+suburb_type,Doveton,u,2.0,,,111.0,2014.0
+suburb_type,Eaglemont,h,2.0,,813.0,240.5,1950.0
+suburb_type,Eaglemont,u,1.0,,95.5,93.0,1970.0
+suburb_type,East Melbourne,h,2.0,,220.0,228.0,1930.0
+suburb_type,East Melbourne,t,2.0,,87.0,115.0,2005.0
+suburb_type,East Melbourne,u,1.0,,0.0,62.5,1982.5
+suburb_type,Edithvale,h,2.0,,612.0,141.0,1960.0
+suburb_type,Edithvale,t,2.0,,253.5,133.0,2007.0
+suburb_type,Edithvale,u,1.0,,320.0,96.0,1987.5
+suburb_type,Elsternwick,h,2.0,,390.5,180.0,1912.5
+suburb_type,Elsternwick,t,2.0,,114.0,133.5,2000.0
+suburb_type,Elsternwick,u,1.0,,0.0,92.0,1970.0
+suburb_type,Eltham,h,2.0,,844.0,182.0,1980.0
+suburb_type,Eltham,t,2.0,,230.5,,2009.0
+suburb_type,Eltham,u,1.0,,488.5,,
+suburb_type,Eltham North,h,2.0,,794.0,206.0,1985.0
+suburb_type,Elwood,h,2.0,,310.0,157.0,1920.0
+suburb_type,Elwood,t,2.0,,142.0,118.5,2007.5
+suburb_type,Elwood,u,1.0,,0.0,73.0,1960.0
+suburb_type,Emerald,h,1.0,,1034.0,61.895,1970.0
+suburb_type,Endeavour Hills,h,2.0,,669.0,145.0,1985.0
+suburb_type,Epping,h,2.0,,536.0,141.5,1995.0
+suburb_type,Epping,t,1.5,,134.5,,
+suburb_type,Epping,u,1.0,,227.0,112.0,2000.0
+suburb_type,Essendon,h,2.0,,567.5,170.5,1950.0
+suburb_type,Essendon,t,2.0,,238.5,142.0,2000.0
+suburb_type,Essendon,u,1.0,,0.0,74.5,1975.0
+suburb_type,Essendon North,h,1.5,,521.0,155.0,1940.0
+suburb_type,Essendon North,t,2.0,,168.0,149.0,2012.0
+suburb_type,Essendon North,u,1.0,,90.0,65.0,1970.0
+suburb_type,Essendon West,h,1.0,,607.0,198.0,1950.0
+suburb_type,Essendon West,t,2.0,,182.0,158.5,2013.0
+suburb_type,Essendon West,u,1.0,,196.0,,1998.0
+suburb_type,Eumemmerring,h,2.0,,899.0,,
+suburb_type,Eynesbury,h,2.0,,,241.0,2016.0
+suburb_type,Fairfield,h,1.0,,481.5,133.0,1927.5
+suburb_type,Fairfield,t,1.0,,162.5,107.0,1999.0
+suburb_type,Fairfield,u,1.0,,0.0,71.5,1985.0
+suburb_type,Fawkner,h,1.0,,609.0,116.0,1960.0
+suburb_type,Fawkner,t,2.0,,262.0,112.0,2009.0
+suburb_type,Fawkner,u,1.0,,195.5,91.0,1985.0
+suburb_type,Fawkner Lot,h,,,,,
+suburb_type,Ferntree Gully,h,2.0,,738.0,166.0,1978.5
+suburb_type,Ferntree Gully,t,2.0,,229.0,320.0,2006.0
+suburb_type,Ferntree Gully,u,2.0,,306.0,120.0,2011.0
+suburb_type,Ferny Creek,h,1.0,,,,
+suburb_type,Fitzroy,h,1.5,,138.0,128.0,1900.0
+suburb_type,Fitzroy,t,1.0,,81.0,105.0,1999.5
+suburb_type,Fitzroy,u,1.0,,0.0,63.0,2007.0
+suburb_type,Fitzroy North,h,1.0,,181.0,125.0,1890.0
+suburb_type,Fitzroy North,t,2.0,,94.5,133.0,2005.0
+suburb_type,Fitzroy North,u,1.0,,0.0,44.0,1995.0
+suburb_type,Flemington,h,1.0,,209.0,114.5,1910.0
+suburb_type,Flemington,t,2.0,,459.0,153.0,2003.0
+suburb_type,Flemington,u,1.0,,0.0,60.0,1970.0
+suburb_type,Footscray,h,1.0,,266.0,106.0,1915.0
+suburb_type,Footscray,t,2.0,,111.5,95.0,2010.0
+suburb_type,Footscray,u,1.0,,0.0,65.5,1972.5
+suburb_type,Forest Hill,h,1.0,,594.0,138.0,1970.0
+suburb_type,Forest Hill,t,2.0,,353.0,,
+suburb_type,Forest Hill,u,1.0,,277.0,286.0,1998.0
+suburb_type,Frankston,h,2.0,,632.0,141.5,1970.0
+suburb_type,Frankston,t,,,,,
+suburb_type,Frankston,u,1.0,,0.0,75.0,1970.0
+suburb_type,Frankston North,h,1.0,,611.5,109.0,1960.0
+suburb_type,Frankston South,h,2.0,,786.0,180.0,1968.0
+suburb_type,Frankston South,t,,,,,
+suburb_type,Gardenvale,h,2.0,,538.0,177.0,1964.5
+suburb_type,Gardenvale,u,1.0,,0.0,75.0,1965.0
+suburb_type,Gisborne,h,2.0,,1290.0,177.0,1975.0
+suburb_type,Gisborne South,h,2.0,,40468.5,230.0,1990.0
+suburb_type,Gladstone Park,h,2.0,,557.0,134.0,1975.0
+suburb_type,Glen Huntly,h,2.0,,553.0,191.5,1930.0
+suburb_type,Glen Huntly,t,1.0,,40.5,73.0,1970.0
+suburb_type,Glen Huntly,u,1.0,,0.0,76.0,1970.0
+suburb_type,Glen Iris,h,2.0,,650.0,205.5,1940.0
+suburb_type,Glen Iris,t,2.0,,327.5,107.5,1970.0
+suburb_type,Glen Iris,u,1.0,,0.0,73.5,1965.0
+suburb_type,Glen Waverley,h,2.0,,725.5,161.0,1970.0
+suburb_type,Glen Waverley,t,2.0,,362.5,138.0,2002.0
+suburb_type,Glen Waverley,u,1.0,,284.0,120.0,1990.0
+suburb_type,Glenroy,h,1.0,,659.0,130.0,1960.0
+suburb_type,Glenroy,t,2.0,,243.0,129.0,2010.5
+suburb_type,Glenroy,u,1.0,,188.5,90.0,1997.5
+suburb_type,Gowanbrae,h,2.0,,453.0,183.5,2005.0
+suburb_type,Gowanbrae,t,2.0,,174.0,155.0,2005.5
+suburb_type,Greensborough,h,2.0,,665.0,152.0,1974.0
+suburb_type,Greensborough,t,1.5,,188.0,,
+suburb_type,Greensborough,u,1.0,,208.0,93.0,1985.0
+suburb_type,Greenvale,h,2.0,,657.0,223.0,2003.0
+suburb_type,Greenvale,t,2.0,,200.5,133.0,2016.0
+suburb_type,Greenvale,u,,,,,
+suburb_type,Hadfield,h,1.0,,594.5,116.0,1960.0
+suburb_type,Hadfield,t,2.0,,201.0,115.0,2012.0
+suburb_type,Hadfield,u,1.0,,225.0,96.0,2007.5
+suburb_type,Hallam,h,1.0,,791.0,121.5,1990.0
+suburb_type,Hampton,h,2.0,,655.5,228.0,1950.0
+suburb_type,Hampton,t,2.0,,348.0,140.0,1999.5
+suburb_type,Hampton,u,1.0,,109.0,85.5,1975.0
+suburb_type,Hampton East,h,2.0,,593.0,154.0,1950.0
+suburb_type,Hampton East,t,2.0,,227.5,163.5,2009.5
+suburb_type,Hampton East,u,1.0,,217.0,91.0,1994.0
+suburb_type,Hampton Park,h,2.0,,643.0,136.0,1993.5
+suburb_type,Hawthorn,h,2.0,,312.0,158.0,1910.0
+suburb_type,Hawthorn,t,2.0,,191.0,140.5,1970.0
+suburb_type,Hawthorn,u,1.0,,0.0,72.5,1970.0
+suburb_type,Hawthorn East,h,2.0,,459.0,172.0,1929.0
+suburb_type,Hawthorn East,t,2.0,,155.0,179.0,2002.0
+suburb_type,Hawthorn East,u,1.0,,0.0,69.0,1970.0
+suburb_type,Healesville,h,2.0,,724.0,156.6,2009.0
+suburb_type,Heatherton,h,1.0,,599.0,,
+suburb_type,Heatherton,u,,,,,
+suburb_type,Heathmont,h,2.0,,731.0,180.0,1965.0
+suburb_type,Heathmont,t,2.0,,183.5,136.5,2009.0
+suburb_type,Heathmont,u,1.0,,0.0,80.0,1980.0
+suburb_type,Heidelberg,h,1.0,,637.0,137.0,1951.0
+suburb_type,Heidelberg,t,1.0,,154.0,123.0,2000.0
+suburb_type,Heidelberg,u,1.0,,333.0,69.0,1977.0
+suburb_type,Heidelberg Heights,h,1.0,,586.0,105.0,1950.0
+suburb_type,Heidelberg Heights,t,2.0,,196.0,107.0,2007.0
+suburb_type,Heidelberg Heights,u,1.0,,146.0,85.0,1989.0
+suburb_type,Heidelberg West,h,1.0,,586.0,95.0,1960.0
+suburb_type,Heidelberg West,t,1.0,,100.0,90.0,2013.0
+suburb_type,Heidelberg West,u,1.0,,92.0,85.0,1984.0
+suburb_type,Highett,h,2.0,,635.0,174.0,1950.0
+suburb_type,Highett,t,2.0,,269.0,158.5,2000.0
+suburb_type,Highett,u,1.0,,130.0,100.0,1982.5
+suburb_type,Hillside,h,2.0,,666.0,192.0,2000.0
+suburb_type,Hillside,u,2.0,,345.0,,2005.0
+suburb_type,Hoppers Crossing,h,2.0,,589.0,144.0,1987.0
+suburb_type,Hoppers Crossing,u,1.0,,222.0,112.0,1990.0
+suburb_type,Hughesdale,h,1.0,,642.5,145.0,1925.0
+suburb_type,Hughesdale,t,2.0,,303.0,167.0,2002.0
+suburb_type,Hughesdale,u,1.0,,0.0,76.0,1970.0
+suburb_type,Huntingdale,h,1.0,,601.5,139.0,1965.0
+suburb_type,Huntingdale,u,,,,,
+suburb_type,Hurstbridge,h,2.0,,909.5,225.0,1985.0
+suburb_type,Ivanhoe,h,2.0,,622.0,185.0,1950.0
+suburb_type,Ivanhoe,t,2.0,,152.0,125.0,1996.0
+suburb_type,Ivanhoe,u,1.0,,55.0,83.0,1970.0
+suburb_type,Ivanhoe East,h,2.0,,771.5,249.5,1950.0
+suburb_type,Ivanhoe East,t,2.0,,180.0,165.0,2012.0
+suburb_type,Ivanhoe East,u,1.0,,0.0,65.0,1960.0
+suburb_type,Jacana,h,1.0,,616.0,93.5,1960.0
+suburb_type,Jacana,t,1.0,,165.0,93.5,2002.0
+suburb_type,Jacana,u,1.0,,197.0,,
+suburb_type,Kalkallo,h,1.0,,2023.0,,
+suburb_type,Kealba,h,2.0,,568.0,163.0,1980.0
+suburb_type,Kealba,t,,,,,
+suburb_type,Kealba,u,,,,,
+suburb_type,Keilor,h,2.0,,553.5,206.0,1975.0
+suburb_type,Keilor,t,,,,,
+suburb_type,Keilor,u,2.0,,,,
+suburb_type,Keilor Downs,h,2.0,,705.0,177.0,1984.0
+suburb_type,Keilor Downs,u,,,,,
+suburb_type,Keilor East,h,2.0,,571.5,166.0,1980.0
+suburb_type,Keilor East,t,2.0,,292.0,156.0,2005.0
+suburb_type,Keilor East,u,1.0,,219.0,95.0,2000.5
+suburb_type,Keilor Lodge,h,2.0,,651.0,153.0,1991.0
+suburb_type,Keilor Lodge,u,2.0,,,,2013.0
+suburb_type,Keilor Park,h,2.0,,619.5,136.5,1975.0
+suburb_type,Keilor Park,t,2.0,,231.0,146.0,2010.0
+suburb_type,Keilor Park,u,1.0,,255.0,134.0,1995.0
+suburb_type,Kensington,h,1.0,,184.0,114.0,1905.0
+suburb_type,Kensington,t,1.0,,105.0,101.0,1998.5
+suburb_type,Kensington,u,1.0,,0.0,74.0,2008.0
+suburb_type,Kew,h,2.0,,635.5,221.0,1930.0
+suburb_type,Kew,t,2.0,,205.0,109.5,1980.0
+suburb_type,Kew,u,1.0,,0.0,87.0,1968.0
+suburb_type,Kew East,h,2.0,,696.0,200.0,1940.0
+suburb_type,Kew East,t,2.0,,277.0,176.0,2007.0
+suburb_type,Kew East,u,1.0,,0.0,72.0,1970.0
+suburb_type,Keysborough,h,2.0,,539.0,168.0,1975.0
+suburb_type,Keysborough,t,2.0,,240.0,,
+suburb_type,Kilsyth,h,1.0,,900.0,120.0,1970.0
+suburb_type,Kilsyth,u,,,,,
+suburb_type,Kings Park,h,1.0,,555.0,126.0,1976.0
+suburb_type,Kings Park,u,,,,,
+suburb_type,Kingsbury,h,1.0,,550.0,136.5,1965.0
+suburb_type,Kingsbury,t,,,,,
+suburb_type,Kingsbury,u,1.0,,218.0,130.0,1970.0
+suburb_type,Kingsville,h,1.0,,275.0,128.0,1917.5
+suburb_type,Kingsville,t,1.0,,,23.0,2006.0
+suburb_type,Kingsville,u,1.0,,0.0,74.0,1970.0
+suburb_type,Knoxfield,h,2.0,,696.0,211.0,1981.0
+suburb_type,Knoxfield,u,,,,,
+suburb_type,Kooyong,h,2.0,,620.0,339.0,1930.0
+suburb_type,Kooyong,t,,,,,
+suburb_type,Kooyong,u,,,,,
+suburb_type,Kurunjang,h,2.0,,652.5,138.0,2000.0
+suburb_type,Lalor,h,1.0,,576.5,125.0,1975.0
+suburb_type,Lalor,t,2.0,,114.0,88.0,2014.0
+suburb_type,Lalor,u,1.0,,143.0,100.0,1980.0
+suburb_type,Langwarrin,h,2.0,,764.5,264.5,2007.0
+suburb_type,Langwarrin,u,1.0,,213.0,102.0,2007.0
+suburb_type,Laverton,h,1.0,,614.0,105.5,1962.5
+suburb_type,Laverton,u,,,,,
+suburb_type,Lilydale,h,2.0,,797.5,125.0,2016.0
+suburb_type,Lower Plenty,h,2.0,,864.0,144.0,1973.0
+suburb_type,Lower Plenty,t,1.5,,380.0,116.0,1975.0
+suburb_type,Lower Plenty,u,1.5,,183.5,120.0,1995.0
+suburb_type,Lynbrook,h,2.0,,,,
+suburb_type,Lysterfield,h,1.0,,622.0,106.0,1980.0
+suburb_type,MacLeod,h,,,,,
+suburb_type,MacLeod,t,,,,,
+suburb_type,MacLeod,u,,,,,
+suburb_type,Maidstone,h,1.0,,333.0,116.0,1955.0
+suburb_type,Maidstone,t,2.0,,162.0,126.5,2012.0
+suburb_type,Maidstone,u,1.0,,168.0,70.0,2011.0
+suburb_type,Malvern,h,2.0,,483.0,216.0,1915.0
+suburb_type,Malvern,t,2.0,,195.0,181.0,1995.0
+suburb_type,Malvern,u,1.0,,0.0,73.45,1970.0
+suburb_type,Malvern East,h,2.0,,611.0,171.0,1930.0
+suburb_type,Malvern East,t,2.0,,193.5,141.0,2000.0
+suburb_type,Malvern East,u,1.0,,0.0,87.5,1967.5
+suburb_type,Maribyrnong,h,2.0,,551.0,184.5,1999.5
+suburb_type,Maribyrnong,t,2.0,,91.0,128.0,2000.0
+suburb_type,Maribyrnong,u,1.0,,186.0,88.0,2000.0
+suburb_type,McKinnon,h,1.0,,600.0,124.0,1934.0
+suburb_type,McKinnon,t,2.0,,305.0,165.0,1995.0
+suburb_type,McKinnon,u,1.5,,220.0,,
+suburb_type,Meadow Heights,h,1.0,,613.5,112.0,1980.0
+suburb_type,Meadow Heights,t,1.0,,154.0,108.0,2008.0
+suburb_type,Meadow Heights,u,1.0,,496.5,104.0,1990.0
+suburb_type,Melbourne,h,2.0,,95.0,,
+suburb_type,Melbourne,u,1.0,,0.0,67.0,2001.0
+suburb_type,Melton,h,2.0,,595.0,135.0,1975.0
+suburb_type,Melton South,h,1.0,,603.0,116.0,1975.0
+suburb_type,Melton South,u,,,,,
+suburb_type,Melton West,h,2.0,,735.0,150.0,1985.0
+suburb_type,Mentone,h,2.0,,585.0,175.0,1975.0
+suburb_type,Mentone,t,2.0,,206.5,155.9676,1994.5
+suburb_type,Mentone,u,1.0,,183.5,68.0,1970.0
+suburb_type,Mernda,h,2.0,,448.0,167.0,2010.0
+suburb_type,Mernda,t,2.0,,,153.0,2010.0
+suburb_type,Mickleham,h,3.0,,501.0,316.5,2011.0
+suburb_type,Middle Park,h,2.0,,183.0,147.0,1900.0
+suburb_type,Middle Park,u,1.0,,0.0,67.0,1965.0
+suburb_type,Mill Park,h,2.0,,604.0,143.0,1985.0
+suburb_type,Mill Park,t,1.0,,156.5,92.0,
+suburb_type,Mill Park,u,1.0,,253.0,88.0,1995.0
+suburb_type,Mitcham,h,2.0,,651.5,160.0,1970.0
+suburb_type,Mitcham,t,2.0,,333.0,146.0,2005.0
+suburb_type,Mitcham,u,1.0,,304.5,110.0,1989.5
+suburb_type,Monbulk,h,2.0,,1611.0,,
+suburb_type,Mont Albert,h,2.0,,719.0,207.0,1938.0
+suburb_type,Mont Albert,t,2.0,,255.0,150.0,2000.0
+suburb_type,Mont Albert,u,1.0,,0.0,92.0,2003.0
+suburb_type,Montmorency,h,2.0,,848.0,158.5,1980.0
+suburb_type,Montmorency,t,2.0,,328.5,157.0,2006.5
+suburb_type,Montmorency,u,1.0,,280.0,,1988.5
+suburb_type,Montrose,h,2.0,,846.0,160.0,1980.0
+suburb_type,Moonee Ponds,h,1.0,,435.0,156.0,1915.0
+suburb_type,Moonee Ponds,t,2.0,,217.0,152.0,2000.0
+suburb_type,Moonee Ponds,u,1.0,,0.0,63.5,1984.5
+suburb_type,Moorabbin,h,2.0,,603.0,141.5,1960.0
+suburb_type,Moorabbin,t,2.0,,230.0,137.5,2001.0
+suburb_type,Moorabbin,u,1.0,,180.0,67.0,1975.0
+suburb_type,Mooroolbark,h,2.0,,879.0,115.0,1975.5
+suburb_type,Mooroolbark,t,2.0,,,127.0,2011.0
+suburb_type,Mordialloc,h,2.0,,618.0,217.5,1982.5
+suburb_type,Mordialloc,t,2.0,,308.0,179.0,2005.5
+suburb_type,Mordialloc,u,1.0,,0.0,67.5,1970.0
+suburb_type,Mount Evelyn,h,1.0,,964.0,127.0,1970.0
+suburb_type,Mount Waverley,h,2.0,,728.0,171.0,1967.0
+suburb_type,Mount Waverley,t,2.0,,270.0,136.5,2001.0
+suburb_type,Mount Waverley,u,1.0,,198.0,125.0,1993.0
+suburb_type,Mulgrave,h,2.0,,664.0,152.0,1970.0
+suburb_type,Mulgrave,t,2.0,,145.0,129.0,2015.0
+suburb_type,Mulgrave,u,1.0,,,105.0,1970.0
+suburb_type,Murrumbeena,h,1.0,,627.0,167.0,1950.0
+suburb_type,Murrumbeena,t,2.0,,238.0,149.5,2000.0
+suburb_type,Murrumbeena,u,1.0,,105.5,81.5,1975.0
+suburb_type,Narre Warren,h,2.0,,709.5,150.0,1995.0
+suburb_type,Narre Warren,t,2.0,,227.0,113.0,2000.0
+suburb_type,Narre Warren,u,,,,,
+suburb_type,New Gisborne,h,2.0,,22675.0,175.0,2002.0
+suburb_type,Newport,h,1.0,,368.0,138.0,1940.0
+suburb_type,Newport,t,2.0,,268.5,174.5,2010.0
+suburb_type,Newport,u,1.0,,81.5,64.0,2006.0
+suburb_type,Niddrie,h,1.0,,646.5,169.0,1955.0
+suburb_type,Niddrie,t,2.0,,278.5,180.0,2012.0
+suburb_type,Niddrie,u,1.0,,202.5,91.5,2010.0
+suburb_type,Noble Park,h,1.0,,660.0,130.0,1960.0
+suburb_type,Noble Park,t,2.0,,,122.0,2004.0
+suburb_type,Noble Park,u,1.0,,197.0,82.0,1998.0
+suburb_type,North Melbourne,h,1.0,,133.0,106.0,1910.0
+suburb_type,North Melbourne,t,1.5,,64.0,103.5,1998.0
+suburb_type,North Melbourne,u,1.0,,0.0,68.5,1998.0
+suburb_type,North Warrandyte,h,2.0,,1457.0,147.0,1970.0
+suburb_type,Northcote,h,1.0,,326.5,125.5,1920.0
+suburb_type,Northcote,t,2.0,,189.5,108.5,2007.0
+suburb_type,Northcote,u,1.0,,0.0,60.0,1970.0
+suburb_type,Notting Hill,h,1.5,,728.5,170.5,1970.0
+suburb_type,Notting Hill,t,1.5,,,125.0,2008.5
+suburb_type,Notting Hill,u,1.0,,390.0,118.0,1970.0
+suburb_type,Nunawading,h,2.0,,656.5,138.0,1960.0
+suburb_type,Nunawading,t,2.0,,313.5,137.0,2012.0
+suburb_type,Nunawading,u,1.0,,292.5,123.5,2001.0
+suburb_type,Oak Park,h,1.0,,694.0,171.5,1960.0
+suburb_type,Oak Park,t,1.5,,182.0,112.0,2013.0
+suburb_type,Oak Park,u,1.0,,175.0,91.0,2009.0
+suburb_type,Oakleigh,h,2.0,,574.0,170.0,1950.0
+suburb_type,Oakleigh,t,,,,,
+suburb_type,Oakleigh,u,1.0,,139.5,99.0,1970.0
+suburb_type,Oakleigh East,h,2.0,,711.0,118.5,1960.0
+suburb_type,Oakleigh East,t,2.0,,272.0,138.0,2005.0
+suburb_type,Oakleigh East,u,1.0,,211.0,90.0,2004.0
+suburb_type,Oakleigh South,h,2.0,,584.0,158.0,1970.0
+suburb_type,Oakleigh South,t,2.0,,220.5,151.5,2000.0
+suburb_type,Oakleigh South,u,1.0,,102.0,84.0,1980.0
+suburb_type,Officer,h,2.0,,480.0,167.0,2013.0
+suburb_type,Ormond,h,2.0,,647.0,158.0,1940.0
+suburb_type,Ormond,t,2.0,,320.0,188.0,2000.0
+suburb_type,Ormond,u,1.0,,0.0,68.5,1975.0
+suburb_type,Pakenham,h,2.0,,649.0,171.5,2004.0
+suburb_type,Parkdale,h,2.0,,627.0,150.0,1960.0
+suburb_type,Parkdale,t,1.5,,298.0,115.5,2007.5
+suburb_type,Parkdale,u,1.0,,471.5,95.0,1970.0
+suburb_type,Parkville,h,2.0,,181.0,168.0,1890.0
+suburb_type,Parkville,t,1.0,,1287.0,,
+suburb_type,Parkville,u,1.0,,2297.0,101.0,1992.5
+suburb_type,Pascoe Vale,h,1.0,,558.0,130.0,1960.0
+suburb_type,Pascoe Vale,t,2.0,,152.0,108.0,2009.5
+suburb_type,Pascoe Vale,u,1.0,,161.5,84.0,1977.5
+suburb_type,Patterson Lakes,h,1.0,,497.5,104.0,2010.0
+suburb_type,Patterson Lakes,u,,,,,
+suburb_type,Plenty,h,2.0,,1000.0,,
+suburb_type,Plumpton,h,2.0,,477.0,178.0,2012.0
+suburb_type,Point Cook,h,2.0,,510.0,192.0,2010.0
+suburb_type,Point Cook,t,2.5,,132.5,138.0,2006.0
+suburb_type,Point Cook,u,,,,,
+suburb_type,Port Melbourne,h,1.0,,162.5,134.0,1910.0
+suburb_type,Port Melbourne,t,2.0,,96.5,140.0,2011.0
+suburb_type,Port Melbourne,u,2.0,,0.0,78.5,2004.5
+suburb_type,Prahran,h,1.0,,201.0,130.0,1900.0
+suburb_type,Prahran,t,2.0,,113.0,119.0,1996.5
+suburb_type,Prahran,u,1.0,,0.0,76.0,1967.5
+suburb_type,Preston,h,1.0,,493.0,126.5,1943.0
+suburb_type,Preston,t,2.0,,142.0,110.0,2009.0
+suburb_type,Preston,u,1.0,,187.0,69.0,1990.0
+suburb_type,Princes Hill,h,1.0,,253.0,156.0,1890.0
+suburb_type,Research,h,1.0,,731.0,131.5,1970.0
+suburb_type,Research,u,,,,,
+suburb_type,Reservoir,h,1.0,,604.5,121.0,1960.0
+suburb_type,Reservoir,t,1.0,,155.5,103.315,2010.0
+suburb_type,Reservoir,u,1.0,,139.0,77.0,1990.0
+suburb_type,Richmond,h,1.0,,168.5,115.0,1900.0
+suburb_type,Richmond,t,2.0,,97.0,118.0,2002.0
+suburb_type,Richmond,u,1.0,,0.0,68.0,2004.5
+suburb_type,Riddells Creek,h,2.0,,1321.5,272.4,2011.0
+suburb_type,Ringwood,h,2.0,,697.0,145.0,1977.0
+suburb_type,Ringwood,t,2.0,,351.0,139.0,2003.0
+suburb_type,Ringwood,u,1.0,,327.0,,1975.0
+suburb_type,Ringwood East,h,2.0,,697.0,116.0,1960.0
+suburb_type,Ringwood East,t,2.0,,277.0,130.5,2016.5
+suburb_type,Ringwood East,u,1.0,,203.5,70.0,1977.5
+suburb_type,Ringwood North,h,2.0,,710.0,133.0,1980.0
+suburb_type,Ringwood North,t,,,,,
+suburb_type,Ringwood North,u,1.0,,209.0,,1996.0
+suburb_type,Ripponlea,h,2.0,,290.0,108.0,1910.0
+suburb_type,Ripponlea,t,2.0,,66.0,111.0,2005.0
+suburb_type,Ripponlea,u,1.0,,604.0,74.0,1970.0
+suburb_type,Rockbank,h,1.5,,925.0,,
+suburb_type,Rosanna,h,2.0,,630.0,147.0,1955.0
+suburb_type,Rosanna,t,1.0,,128.5,89.0,1990.0
+suburb_type,Rosanna,u,1.0,,206.5,105.0,1980.0
+suburb_type,Rowville,h,2.0,,675.0,217.5,1994.0
+suburb_type,Roxburgh Park,h,2.0,,520.0,181.0,2000.0
+suburb_type,Roxburgh Park,t,2.0,,245.0,143.0,2000.0
+suburb_type,Sandhurst,h,2.0,,419.0,187.0,2010.0
+suburb_type,Sandringham,h,2.0,,556.0,176.5,1945.0
+suburb_type,Sandringham,t,2.0,,388.0,184.0,2000.0
+suburb_type,Sandringham,u,1.0,,0.0,74.5,1970.0
+suburb_type,Scoresby,h,2.0,,730.0,151.5,1980.0
+suburb_type,Seabrook,h,2.0,,531.0,111.0,1994.5
+suburb_type,Seaford,h,2.0,,631.0,158.0,1968.5
+suburb_type,Seaford,t,1.0,,150.0,106.0,1970.0
+suburb_type,Seaford,u,1.5,,264.0,129.5,2005.0
+suburb_type,Seaholme,h,2.0,,581.0,192.5,2005.0
+suburb_type,Seaholme,t,,,,,
+suburb_type,Seaholme,u,1.0,,0.0,,
+suburb_type,Seddon,h,1.0,,227.0,118.0,1910.0
+suburb_type,Seddon,t,1.5,,111.5,127.0,2011.0
+suburb_type,Seddon,u,1.0,,0.0,63.5,1975.0
+suburb_type,Silvan,h,2.0,,38490.0,,
+suburb_type,Skye,h,1.5,,521.0,152.0,1988.5
+suburb_type,South Kingsville,h,1.0,,669.0,130.0,1975.0
+suburb_type,South Kingsville,t,2.0,,278.0,118.5,2005.5
+suburb_type,South Kingsville,u,1.0,,78.0,83.0,1970.0
+suburb_type,South Melbourne,h,2.0,,140.0,122.5,1890.0
+suburb_type,South Melbourne,t,2.0,,146.0,75.0,2002.0
+suburb_type,South Melbourne,u,2.0,,0.0,90.0,2001.0
+suburb_type,South Morang,h,2.0,,545.0,172.5,2005.0
+suburb_type,South Morang,t,1.5,,230.0,131.0,2010.0
+suburb_type,South Morang,u,1.0,,216.0,,
+suburb_type,South Yarra,h,2.0,,206.5,137.0,1905.5
+suburb_type,South Yarra,t,2.0,,163.0,144.0,1999.0
+suburb_type,South Yarra,u,1.0,,0.0,64.0,1970.0
+suburb_type,Southbank,h,1.0,,0.0,,1947.0
+suburb_type,Southbank,u,1.0,,0.0,79.0,2000.0
+suburb_type,Spotswood,h,1.0,,438.0,127.0,1950.0
+suburb_type,Spotswood,t,3.0,,278.0,277.0,2015.0
+suburb_type,Spotswood,u,1.0,,205.0,78.5,1991.5
+suburb_type,Springvale,h,1.0,,623.0,99.0,1952.5
+suburb_type,Springvale,t,,,,,
+suburb_type,Springvale,u,2.0,,155.0,89.25,
+suburb_type,Springvale South,h,1.0,,638.0,105.0,1980.0
+suburb_type,Springvale South,u,,,,,
+suburb_type,St Albans,h,1.0,,582.0,130.0,1970.0
+suburb_type,St Albans,t,1.0,,200.0,134.0,2007.0
+suburb_type,St Albans,u,1.0,,388.0,95.0,1992.0
+suburb_type,St Helena,h,2.0,,772.5,167.0,1985.0
+suburb_type,St Kilda,h,1.5,,264.0,134.0,1910.0
+suburb_type,St Kilda,t,2.0,,128.0,183.0,2000.0
+suburb_type,St Kilda,u,1.0,,0.0,67.0,1970.0
+suburb_type,Strathmore,h,2.0,,640.0,187.0,1970.0
+suburb_type,Strathmore,t,2.5,,305.0,163.0,2008.0
+suburb_type,Strathmore,u,1.0,,288.0,94.0,1970.0
+suburb_type,Strathmore Heights,h,2.0,,539.0,192.0,1966.0
+suburb_type,Strathmore Heights,t,2.0,,306.0,206.0,2010.0
+suburb_type,Strathmore Heights,u,,,,,
+suburb_type,Sunbury,h,2.0,,673.0,149.0,1990.0
+suburb_type,Sunbury,t,2.0,,244.0,,
+suburb_type,Sunbury,u,1.0,,143.0,112.0,1999.0
+suburb_type,Sunshine,h,1.0,,534.0,116.5,1950.0
+suburb_type,Sunshine,t,2.0,,214.0,97.0,2008.0
+suburb_type,Sunshine,u,1.0,,153.0,115.0,1988.5
+suburb_type,Sunshine North,h,1.0,,592.0,126.5,1961.0
+suburb_type,Sunshine North,t,2.0,,283.0,181.6,2005.0
+suburb_type,Sunshine North,u,1.0,,82.0,,
+suburb_type,Sunshine West,h,1.0,,626.5,131.0,1970.0
+suburb_type,Sunshine West,t,2.0,,249.5,124.45,2008.0
+suburb_type,Sunshine West,u,1.0,,240.0,106.0,2004.5
+suburb_type,Surrey Hills,h,2.0,,702.0,231.0,1930.0
+suburb_type,Surrey Hills,t,2.0,,226.0,101.0,1983.5
+suburb_type,Surrey Hills,u,1.0,,167.5,80.0,1970.0
+suburb_type,Sydenham,h,2.0,,646.0,156.0,2000.0
+suburb_type,Sydenham,t,2.0,,,,
+suburb_type,Sydenham,u,1.0,,,80.0,2017.0
+suburb_type,Tarneit,h,2.0,,427.5,157.5,2009.0
+suburb_type,Tarneit,u,2.0,,,116.0,2006.0
+suburb_type,Taylors Hill,h,2.0,,619.5,210.5,2005.0
+suburb_type,Taylors Lakes,h,2.0,,678.5,231.0,1993.0
+suburb_type,Taylors Lakes,t,1.5,,198.0,130.0,1997.0
+suburb_type,Taylors Lakes,u,,,,,
+suburb_type,Tecoma,h,,,,,
+suburb_type,Templestowe,h,2.0,,786.0,265.0,1985.0
+suburb_type,Templestowe,t,2.0,,281.0,121.0,1999.0
+suburb_type,Templestowe Lower,h,2.0,,720.0,180.0,1970.0
+suburb_type,Templestowe Lower,t,1.5,,293.5,115.0,2008.0
+suburb_type,Templestowe Lower,u,1.0,,349.0,105.0,1977.5
+suburb_type,The Basin,h,1.0,,901.0,102.0,1960.0
+suburb_type,Thomastown,h,1.0,,570.0,129.5,1970.0
+suburb_type,Thomastown,t,1.0,,,118.0,2009.0
+suburb_type,Thomastown,u,1.0,,180.5,78.0,2003.0
+suburb_type,Thornbury,h,1.0,,374.0,127.0,1930.0
+suburb_type,Thornbury,t,2.0,,158.0,139.0,2009.0
+suburb_type,Thornbury,u,1.0,,0.0,57.5,1970.0
+suburb_type,Toorak,h,2.0,,435.0,236.0,1956.5
+suburb_type,Toorak,t,2.0,,141.0,214.0,1998.0
+suburb_type,Toorak,u,1.0,,0.0,94.0,1970.0
+suburb_type,Travancore,h,2.0,,329.0,172.5,1927.5
+suburb_type,Travancore,t,1.0,,326.0,,1996.0
+suburb_type,Travancore,u,1.0,,0.0,51.0,2011.0
+suburb_type,Truganina,h,2.0,,442.0,163.0,2011.0
+suburb_type,Truganina,t,1.0,,206.0,,
+suburb_type,Truganina,u,2.0,,302.0,138.0,2008.0
+suburb_type,Tullamarine,h,1.0,,573.0,142.0,1977.5
+suburb_type,Tullamarine,t,2.0,,197.0,,
+suburb_type,Tullamarine,u,1.0,,80.5,109.0,1991.0
+suburb_type,Upwey,h,1.5,,1596.5,195.0,2009.0
+suburb_type,Vermont,h,2.0,,653.5,161.0,1970.0
+suburb_type,Vermont,t,2.0,,260.0,166.0,2008.0
+suburb_type,Vermont,u,1.0,,,,
+suburb_type,Vermont South,h,2.0,,784.5,199.5,1980.0
+suburb_type,Vermont South,t,2.0,,,152.0,2009.0
+suburb_type,Vermont South,u,2.0,,302.0,,
+suburb_type,Viewbank,h,2.0,,654.0,166.0,1975.0
+suburb_type,Viewbank,u,1.0,,196.0,95.0,1980.0
+suburb_type,Wallan,h,2.0,,738.5,136.0,1985.0
+suburb_type,Wandin North,h,2.0,,40500.0,,
+suburb_type,Wantirna,h,2.0,,734.0,176.0,1980.0
+suburb_type,Wantirna,t,,,,,
+suburb_type,Wantirna South,h,2.0,,720.0,203.0,1985.0
+suburb_type,Wantirna South,t,1.5,,195.5,141.0,2001.0
+suburb_type,Wantirna South,u,1.0,,163.5,71.0,2006.0
+suburb_type,Warrandyte,h,2.0,,1529.0,257.5,1985.0
+suburb_type,Warranwood,h,2.0,,921.0,197.0,1980.0
+suburb_type,Waterways,h,2.0,,612.0,244.0,2007.5
+suburb_type,Watsonia,h,1.0,,595.0,122.5,1960.0
+suburb_type,Watsonia,t,1.0,,184.0,,
+suburb_type,Watsonia,u,1.0,,160.0,95.0,1977.5
+suburb_type,Watsonia North,h,1.0,,572.5,145.0,1970.0
+suburb_type,Wattle Glen,h,2.0,,601.0,189.0,2012.0
+suburb_type,Werribee,h,2.0,,580.0,139.5,1985.0
+suburb_type,Werribee,u,1.0,,379.0,119.0,2001.5
+suburb_type,Werribee South,h,3.0,,1315.0,,
+suburb_type,West Footscray,h,1.0,,386.0,113.0,1945.0
+suburb_type,West Footscray,t,1.0,,146.0,135.0,2012.0
+suburb_type,West Footscray,u,1.0,,60.0,99.0,1970.0
+suburb_type,West Melbourne,h,1.0,,167.0,182.0,1880.0
+suburb_type,West Melbourne,t,2.0,,116.0,131.0,2006.0
+suburb_type,West Melbourne,u,1.0,,0.0,86.5,1996.0
+suburb_type,Westmeadows,h,2.0,,561.5,140.0,1977.5
+suburb_type,Westmeadows,t,1.5,,184.5,135.0,2014.5
+suburb_type,Westmeadows,u,1.0,,,73.0,1995.0
+suburb_type,Wheelers Hill,h,2.0,,700.0,190.0,1980.0
+suburb_type,Wheelers Hill,t,,,,,
+suburb_type,Whittlesea,h,2.0,,972.0,135.0,2009.0
+suburb_type,Wildwood,h,2.0,,,,
+suburb_type,Williams Landing,h,2.0,,448.0,248.0,2011.5
+suburb_type,Williams Landing,t,2.0,,222.0,149.0,
+suburb_type,Williamstown,h,2.0,,330.0,167.0,1960.0
+suburb_type,Williamstown,t,2.0,,117.5,148.0,2006.0
+suburb_type,Williamstown,u,1.0,,0.0,65.0,1980.0
+suburb_type,Williamstown North,h,2.0,,468.0,159.5,1949.5
+suburb_type,Williamstown North,t,2.0,,146.0,141.0,2001.0
+suburb_type,Williamstown North,u,1.0,,0.0,61.0,1970.0
+suburb_type,Windsor,h,1.0,,188.0,130.0,1907.0
+suburb_type,Windsor,t,2.0,,150.0,,
+suburb_type,Windsor,u,1.0,,0.0,75.0,1970.0
+suburb_type,Wollert,h,2.0,,400.0,184.0,2014.0
+suburb_type,Wollert,t,2.0,,162.0,150.0,2011.0
+suburb_type,Wollert,u,1.0,,197.0,,
+suburb_type,Wonga Park,h,2.5,,0.0,241.5,1910.0
+suburb_type,Wyndham Vale,h,2.0,,545.0,135.0,2000.0
+suburb_type,Wyndham Vale,u,,,,,
+suburb_type,Yallambie,h,2.0,,589.5,154.0,1978.0
+suburb_type,Yallambie,t,,,,,
+suburb_type,Yallambie,u,,,,,
+suburb_type,Yarra Glen,h,2.0,,863.0,180.56,1975.0
+suburb_type,Yarraville,h,1.0,,356.0,122.0,1940.0
+suburb_type,Yarraville,t,2.0,,169.0,141.0,2011.0
+suburb_type,Yarraville,u,1.0,,0.0,72.5,1970.0
+suburb_type,croydon,h,,,,,
+suburb_type,viewbank,t,,,,,
+type,,h,2.0,,575.0,148.0,1960.0
+type,,t,2.0,,209.0,133.0,2006.0
+type,,u,1.0,,0.0,75.0,1975.0
+global,,,1.0,2.0,512.0,133.0,1970.0
