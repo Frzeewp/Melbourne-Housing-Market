@@ -1,0 +1,4 @@
+__pycache__/
+.pytest_cache/
+.venv/
+Melbourne_housing_FULL.csv
